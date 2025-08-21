@@ -1,0 +1,22 @@
+[
+    {
+        "field": "username",
+        "type": "text",
+        "default": ""
+    },
+    {
+        "field": "password",
+        "type": "password",
+        "default": ""
+    },
+    {
+        "field": "terms",
+        "type": "checkbox",
+        "default": ""
+    },
+    {
+        "field": null,
+        "type": "submit",
+        "default": "Submit"
+    }
+]
